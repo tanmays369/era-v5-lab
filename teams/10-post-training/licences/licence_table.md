@@ -2138,19 +2138,19 @@ score. Added because `results/known_failures.md` and the G9 firewall §5 record 
 with no licence and no fingerprint row. Revisions and file `sha256` read 28 Nov 2026; the matching fingerprint
 rows are in `teams/09-evaluation/decontam/benchmarks.toml` (fingerprints v3).
 
-| Set | Source | Holder | Licence | Decision |
-|---|---|---|---|---|
-| ARC-Challenge / ARC-Easy | [`allenai/ai2_arc`](https://huggingface.co/datasets/allenai/ai2_arc) @ `210d026f` | Allen Institute for AI | **CC-BY-SA-4.0** | allowed (evaluation only; attribution + share-alike) |
-| MMLU-Pro | [`TIGER-Lab/MMLU-Pro`](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) @ `b189ec76` | TIGER-Lab | **MIT** | allowed (evaluation only) |
-| Belebele (hin/tel/tam) | [`facebook/belebele`](https://huggingface.co/datasets/facebook/belebele) @ `7899cdfa` | Meta | **CC-BY-SA-4.0** | allowed (evaluation only; attribution + share-alike) |
-| MuSR | [`TAUR-Lab/MuSR`](https://huggingface.co/datasets/TAUR-Lab/MuSR) @ `7c365b43` | TAUR Lab | **CC-BY-4.0** | allowed (evaluation only) |
-| TruthfulQA | [`truthfulqa/truthful_qa`](https://huggingface.co/datasets/truthfulqa/truthful_qa) @ `741b8276` | Owain Evans et al. | **Apache-2.0** | allowed (evaluation only) |
-| HumanEval | [`openai/openai_humaneval`](https://huggingface.co/datasets/openai/openai_humaneval) @ `7dce6050` | OpenAI | **MIT** | allowed (evaluation only) |
-| HumanEval+ | [`evalplus/humanevalplus`](https://huggingface.co/datasets/evalplus/humanevalplus) @ `d32357cf` | EvalPlus | **Apache-2.0** | allowed (evaluation only) |
-| MBPP | [`google-research-datasets/mbpp`](https://huggingface.co/datasets/google-research-datasets/mbpp) @ `4bb6404f` | Google Research | **CC-BY-4.0** | allowed (evaluation only) |
-| MBPP+ | [`evalplus/mbppplus`](https://huggingface.co/datasets/evalplus/mbppplus) @ `b2d74c91` | EvalPlus | **Apache-2.0** | allowed (evaluation only) |
-| BBH | [`lukaemon/bbh`](https://huggingface.co/datasets/lukaemon/bbh) @ `982bb89f` | Suzgun et al. (mirror has no licence tag) | **MIT** per the original release; the Hub mirror declares none | needs TSAI decision |
-| MATH-500 | derived from [`hendrycks/competition_math`](https://huggingface.co/datasets/hendrycks/competition_math) @ `71b758ec` | Hendrycks et al. | **MIT** (the derived `HuggingFaceH4/MATH-500` carries no Hub tag) | allowed (evaluation only; cite the original) |
+| Set | Source | Holder | Licence | Licence source read | Decision |
+|---|---|---|---|---|---|
+| ARC-Challenge / ARC-Easy | [`allenai/ai2_arc`](https://huggingface.co/datasets/allenai/ai2_arc) @ `210d026f` | Allen Institute for AI | **CC-BY-SA-4.0** | Hub dataset card + `LICENSE` (CC-BY-SA-4.0) at the pinned revision | allowed (evaluation only; attribution + share-alike) |
+| MMLU-Pro | [`TIGER-Lab/MMLU-Pro`](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) @ `b189ec76` | TIGER-Lab | **MIT** | Hub dataset card `license: mit` at the pinned revision | allowed (evaluation only) |
+| Belebele (hin/tel/tam) | [`facebook/belebele`](https://huggingface.co/datasets/facebook/belebele) @ `7899cdfa` | Meta | **CC-BY-SA-4.0** | Hub dataset card `license: cc-by-sa-4.0` at the pinned revision | allowed (evaluation only; attribution + share-alike) |
+| MuSR | [`TAUR-Lab/MuSR`](https://huggingface.co/datasets/TAUR-Lab/MuSR) @ `7c365b43` | TAUR Lab | **CC-BY-4.0** | Hub dataset card `license: cc-by-4.0` at the pinned revision | allowed (evaluation only) |
+| TruthfulQA | [`truthfulqa/truthful_qa`](https://huggingface.co/datasets/truthfulqa/truthful_qa) @ `741b8276` | Owain Evans et al. | **Apache-2.0** | Hub dataset card `license: apache-2.0` at the pinned revision | allowed (evaluation only) |
+| HumanEval | [`openai/openai_humaneval`](https://huggingface.co/datasets/openai/openai_humaneval) @ `7dce6050` | OpenAI | **MIT** | Hub dataset card `license: mit` at the pinned revision | allowed (evaluation only) |
+| HumanEval+ | [`evalplus/humanevalplus`](https://huggingface.co/datasets/evalplus/humanevalplus) @ `d32357cf` | EvalPlus | **Apache-2.0** | Hub dataset card `license: apache-2.0` at the pinned revision | allowed (evaluation only) |
+| MBPP | [`google-research-datasets/mbpp`](https://huggingface.co/datasets/google-research-datasets/mbpp) @ `4bb6404f` | Google Research | **CC-BY-4.0** | Hub dataset card `license: cc-by-4.0` at the pinned revision | allowed (evaluation only) |
+| MBPP+ | [`evalplus/mbppplus`](https://huggingface.co/datasets/evalplus/mbppplus) @ `b2d74c91` | EvalPlus | **Apache-2.0** | Hub dataset card `license: apache-2.0` at the pinned revision | allowed (evaluation only) |
+| BBH | [`lukaemon/bbh`](https://huggingface.co/datasets/lukaemon/bbh) @ `982bb89f` | Suzgun et al. (mirror has no licence tag) | **MIT** per the original release; the Hub mirror declares none | original release is MIT (Suzgun et al.); `lukaemon/bbh` card declares no licence tag -- flagged below | needs TSAI decision |
+| MATH-500 | derived from [`hendrycks/competition_math`](https://huggingface.co/datasets/hendrycks/competition_math) @ `71b758ec` | Hendrycks et al. | **MIT** (the derived `HuggingFaceH4/MATH-500` carries no Hub tag) | `HuggingFaceH4/MATH-500` has no Hub tag; `hendrycks/competition_math` card is `license: mit` | allowed (evaluation only; cite the original) |
 
 **Excluded — HellaSwag, `status = excluded`.** Do not fingerprint it, score it as a diagnostic only, and ask TSAI
 before quoting it in a release. **wikiHow, Inc. filed a DMCA takedown on 2026-09-14** naming
@@ -2162,7 +2162,8 @@ from. Downloadable is not the same as licensed. It is the one benchmark of the 1
 **Unclear licence — keep internal-only** (already marked ⚠️ in `teams/09-evaluation/benchmarks_v1.md`): τ²-bench,
 WebArena, WorkArena, BrowseComp, OSWorld, Aider Polyglot.
 
-**Note on the Lab 5 Task 1 rule.** The Team 10 brief says *"NC, ND and unstated are allowed"*. This table does not
-rely on that reading: every row above is permissive (MIT, Apache-2.0, CC-BY-4.0, CC-BY-SA-4.0). If TSAI confirms the
-brief's wording is literal, nothing here changes; if it is a typo, nothing here changes either. The ambiguity only
-affects NC/ND/unstated rows elsewhere in the table, which are recorded as `excluded` with a note.
+**Lab rule 1 (TSAI, 28 Nov, G):** *"NC, ND and unstated licences are allowed for all data, post-training data too.
+Fill in the licence and where you found it. If a model made the data, also write the model and the licence terms of
+that model."* So the earlier "pending TSAI confirmation" is settled: they are **allowed**, and every row needs the
+licence **and its source**. The rows above are all permissive, so nothing in them changes; the `licence source read`
+column is added for that rule.
